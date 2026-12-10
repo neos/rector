@@ -17,7 +17,7 @@
     },
     "require": {
         "php": "^8.3",
-        "rector/rector": "^2.0",
+        "rector/rector": "^2.9",
         "symfony/yaml": "*",
         "neos/utility-arrays": "*",
         "webmozart/assert": "^1.11"
